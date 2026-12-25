@@ -21,3 +21,8 @@ https://github.com/larksuite/cli
 - 其它文件
   - 走云盘
   - 只允许在文件夹 `workspace` 中操作
+
+## cloudflare
+
+1. 安装 CLI：`npm install --global cf@latest`
+2. 安装技能：`npx skills add https://github.com/cloudflare/skills --skill cloudflare cf-cli wrangler workers-best-practices`
